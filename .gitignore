@@ -11,3 +11,7 @@
 # Ignore other potentially unwanted IDE files
 *.iml
 .vscode/
+
+# Reproducible local Gradle caches and IDE compiler output.
+/.gradle/
+/bin/
